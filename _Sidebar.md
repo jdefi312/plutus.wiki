@@ -1,3 +1,4 @@
 **Inicio**
 
-**Functional Blockchain Contracts**
+[Functional Blockchain Contracts
+ ](https://github.com/jdefi312/plutus/wiki/Functional-Blockchain-Contracts)
