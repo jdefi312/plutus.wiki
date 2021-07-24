@@ -1,2 +1,3 @@
-Inicio
+**Inicio**
+
 **Functional Blockchain Contracts**
