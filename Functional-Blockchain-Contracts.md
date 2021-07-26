@@ -1,6 +1,8 @@
-Fecha: en mayo de 2020
+Fecha de publicación: en mayo de 2020
 
 Dirección al enlace original: https://iohk.io/en/research/library/papers/functional-blockchain-contracts/
+
+Última fecha de revisión: 26/07/2021
 
 **Introducción**
 
@@ -18,5 +20,8 @@ Extracto del enlace anterior:
 
 [...] la causa más probable por la que las personas siguen creando objetos mutables es la inercia de la mente, también conocida como resistencia al cambio. Tenga en cuenta que la mayoría de los desarrolladores de hoy en día se han capacitado mucho antes de que la inmutabilidad (y el paradigma que lo contiene, la programación funcional) se hayan "puesto de moda" en su esfera de influencia, y no mantienen sus conocimientos actualizados sobre las nuevas herramientas y métodos de nuestro comercio. De hecho, muchos de nosotros los humanos positivamente resistimos nuevas ideas y procesos. "He estado programando así durante nn años y no me importan las últimas estúpidas modas".
 
-Siempre según lo que se propone en este paper, otra razón para cambiar el enfoque se basa en la creencia que crear un lenguaje personalizado para resolver los problemas observados en la blockchain de Ethereum no es la mejor solución por no ser un lenguaje con bagaje un por lo tanto expuesto a muchas vulnerabilidades. Muestra el ejemplo de la historia de DAO. Demoledor el ejemplo. Puedes consultar https://www.xataka.com/seguridad/the-dao-y-el-caso-del-robo-de-los-50-millones-de-dolares-en-ethereum-insert-coin-1x01 para una visión más naïve que la ofrecida por el documento del paper. A Charles Hoskinson le he escuchado usar como ejemplo el fallo de software del  Boeing 737 Max para ejemplificar la superioridad del planteamiento de Cardano sobre Ethereum y por lo tanto sobre Polkadot. Como dicen que dijo Mark Twain o más bien parafraseándolo "Si tu única herramienta es un martillo, todo es un clavo". 
-<VAmos por la página 2, voy a almozar y vuelvo>
+Siempre según lo que se propone en este paper, otra razón para cambiar el enfoque se basa en la creencia que crear un lenguaje personalizado para resolver los problemas observados en la blockchain de Ethereum no es la mejor solución por no ser un lenguaje con bagaje un por lo tanto expuesto a muchas vulnerabilidades. Muestra el ejemplo de la historia de DAO. Demoledor el ejemplo. Puedes consultar https://www.xataka.com/seguridad/the-dao-y-el-caso-del-robo-de-los-50-millones-de-dolares-en-ethereum-insert-coin-1x01 para una visión más naïve que la ofrecida por el documento del paper. A Charles Hoskinson le he escuchado usar como ejemplo el fallo de software del  Boeing 737 Max para ejemplificar la superioridad del planteamiento de Cardano sobre Ethereum y por lo tanto sobre Polkadot. Como dicen que dijo Mark Twain o más bien parafraseándolo: "Si tu única herramienta es un martillo, todo es un clavo". _El tiempo da y quita razones_.
+
+Como se ha referido en párrafos anteriores, Cardano se propone como una solución de tercera generación basada con dos mejoras sustanciales:
+ 1. El uso de PoS(Proof of Stake), o prueba de participación, desarrollado en otro paper de 2017( OUROBOROS,Aggelos Kiayias)
+ 2. 
