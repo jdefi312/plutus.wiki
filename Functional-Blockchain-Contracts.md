@@ -24,4 +24,8 @@ Siempre según lo que se propone en este paper, otra razón para cambiar el enfo
 
 Como se ha referido en párrafos anteriores, Cardano se propone como una solución de tercera generación basada con dos mejoras sustanciales:
  1. El uso de PoS(Proof of Stake), o prueba de participación, desarrollado en otro paper de 2017( OUROBOROS,Aggelos Kiayias)
- 2. 
+ 2. El uso de EUTxO(Extended UTxO)
+
+# 2. El Modelo de programación Plutus
+
+
